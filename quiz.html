@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مغامرات النزاهة</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+
+<h2>🛡️ النزاهة</h2>
+
+<ul>
+<li><a href="index.html">الرئيسية</a></li>
+<li><a href="story.html">القصة</a></li>
+<li><a href="values.html">القيم</a></li>
+<li><a href="quiz.html">الاختبار</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>🎮 مغامرات النزاهة</h1>
+
+<p>
+اختر التصرف الصحيح في كل موقف
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h2>🎒 المحفظة المفقودة</h2>
+
+<p>
+وجدت محفظة مليئة بالنقود في ساحة المدرسة.
+</p>
+
+<button class="btn"
+onclick="showResult('walletResult','✅ أحسنت! النزاهة تعني إعادة الأمانات.',true)">
+تسليمها للإدارة
+</button>
+
+<button class="btn"
+onclick="showResult('walletResult','❌ المحفظة ليست ملكك.',false)">
+الاحتفاظ بها
+</button>
+
+<div id="walletResult" class="story-result">
+اختر إجابة
+</div>
+</div>
+
+<div class="card">
+<h2>📝 أثناء الاختبار</h2>
+
+<p>
+طلب منك زميلك إعطاءه الإجابة.
+</p>
+
+<button class="btn"
+onclick="showResult('examResult','✅ ممتاز! النزاهة أهم من الدرجات.',true)">
+أرفض بلطف
+</button>
+
+<button class="btn"
+onclick="showResult('examResult','❌ الغش يتعارض مع النزاهة.',false)">
+أعطيه الإجابة
+</button>
+
+<div id="examResult" class="story-result">
+اختر إجابة
+</div>
+</div>
+
+<div class="card">
+<h2>📚 كتاب المكتبة</h2>
+
+<p>
+استعرت كتاباً من المكتبة وانتهيت من قراءته.
+</p>
+
+<button class="btn"
+onclick="showResult('bookResult','✅ رائع! إعادة الممتلكات أمانة.',true)">
+أعيده للمكتبة
+</button>
+
+<button class="btn"
+onclick="showResult('bookResult','❌ يجب إعادة الكتاب.',false)">
+أحتفظ به
+</button>
+
+<div id="bookResult" class="story-result">
+اختر إجابة
+</div>
+</div>
+
+<div class="card">
+<h2>⚽ في الملعب</h2>
+
+<p>
+لمست الكرة يدك والحكم لم يلاحظ.
+</p>
+
+<button class="btn"
+onclick="showResult('ballResult','✅ الصدق شجاعة.',true)">
+أخبر الحكم
+</button>
+
+<button class="btn"
+onclick="showResult('ballResult','❌ النزاهة تعني قول الحقيقة.',false)">
+أسكت
+</button>
+
+<div id="ballResult" class="story-result">
+اختر إجابة
+</div>
+</div>
+
+<div class="card">
+<h2>🏪 المتجر</h2>
+
+<p>
+البائع أعاد لك مبلغاً أكثر من حقك.
+</p>
+
+<button class="btn"
+onclick="showResult('shopResult','✅ تصرف يدل على الأمانة.',true)">
+أعيد المبلغ الزائد
+</button>
+
+<button class="btn"
+onclick="showResult('shopResult','❌ المال ليس من حقك.',false)">
+أحتفظ بالمبلغ
+</button>
+
+<div id="shopResult" class="story-result">
+اختر إجابة
+</div>
+</div>
+
+<div class="card">
+<h2>💻 الصف الإلكتروني</h2>
+
+<p>
+شاهدت زميلاً يستخدم حساب شخص آخر.
+</p>
+
+<button class="btn"
+onclick="showResult('techResult','✅ أحسنت! حماية الحقوق مسؤولية.',true)">
+أنصحه بإيقاف ذلك
+</button>
+
+<button class="btn"
+onclick="showResult('techResult','❌ هذا تصرف غير صحيح.',false)">
+أتجاهل الأمر
+</button>
+
+<div id="techResult" class="story-result">
+اختر إجابة
+</div>
+</div>
+
+</div>
+
+<h2 id="scoreText"></h2>
+
+<div id="finalCertificate" style="display:none;">
+
+<div class="certificate">
+
+<h1>🏆 شهادة سفير النزاهة 🏆</h1>
+
+<hr>
+
+<p>
+تُمنح هذه الشهادة تقديراً لاجتياز
+مغامرات النزاهة بنجاح.
+</p>
+
+<p>
+وإظهار فهم مميز لقيم:
+</p>
+
+<p>
+✅ الصدق
+<br><br>
+
+✅ الأمانة
+<br><br>
+
+✅ المسؤولية
+<br><br>
+
+✅ العدل
+</p>
+
+<h2>
+🥇 سفير النزاهة الذهبي
+</h2>
+
+<p>
+🏆 النتيجة النهائية: اجتزت جميع التحديات بنجاح
+</p>
+
+<p>
+🎉 شكراً لك على إكمال جميع تحديات النزاهة
+والمساهمة في نشر قيم الصدق والأمانة.
+</p>
+
+<button onclick="window.print()" class="btn print-btn">
+🖨️ طباعة الشهادة
+</button>
+
+</div>
+
+</div>
+
+<div class="footer-buttons">
+
+<button onclick="history.back()" class="btn">
+⬅️ رجوع
+</button>
+
+<button onclick="window.location.href='index.html'" class="btn">
+🏠 الرئيسية
+</button>
+
+<button onclick="closeWebsite()" class="btn exit-btn">
+🚪 خروج
+</button>
+
+</div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
